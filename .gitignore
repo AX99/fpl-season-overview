@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Streamlit secrets (never commit credentials)
+.streamlit/secrets.toml
+
+# Local editor / agent config
+.claude/
